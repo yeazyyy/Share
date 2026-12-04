@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Share</string>
+
+    <string name="app_tagline">Скачивайте видео из TikTok без водного знака</string>
+    <string name="how_to_title">Как пользоваться</string>
+    <string name="step_1">1. Откройте видео в TikTok</string>
+    <string name="step_2">2. Нажмите «Поделиться»</string>
+    <string name="step_3">3. Выберите «Share» в списке</string>
+    <string name="step_4">4. Видео сохранится в Downloads</string>
+    <string name="format_title">Формат загрузки</string>
+
+    <string name="format_mp4">Видео (MP4)</string>
+    <string name="format_mp3">Только звук (MP3)</string>
+    <string name="note_photo">Работает только с видео.\nФото-посты не поддерживаются.</string>
+
+    <string name="note_notifications">Разрешите уведомления, чтобы видеть подтверждение загрузки</string>
+    <string name="status_ready">Готово к работе</string>
+
+</resources>
